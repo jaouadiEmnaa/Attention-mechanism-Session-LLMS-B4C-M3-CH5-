@@ -7,6 +7,8 @@ python scripts/main.py fit --config config/vit_fmnist.yaml
 
 '''
 
+import utils.transport
+import utils.session
 from lightning.pytorch.cli import LightningCLI
 
 
